@@ -66,7 +66,7 @@ It is intentionally simple. There are no unnecessary features or complex setup â
 Clone the repository and install the dependencies:
 
 ```bash
-git clone https://github.com/Iamlittlecloudyfox/Cloudstale.git
+git clone https://github.com/Littlecloudyfox/Cloudstale.git
 cd Cloudstale
 npm install
 ```
